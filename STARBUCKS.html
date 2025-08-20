@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Starbucks Coffee</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    header {
+      background-color: #006241;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 32px;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #b3e5c3;
+    }
+
+    .hero {
+      background-color: #dcebe3;
+      text-align: center;
+      padding: 100px 20px 80px;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      color: #006241;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #444;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 14px 28px;
+      background-color: #00754a;
+      color: white;
+      text-decoration: none;
+      border: none;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 16px;
+      transition: background 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background-color: #005c3b;
+    }
+
+    section {
+      padding: 60px 40px;
+    }
+
+    .menu {
+      background-color: white;
+      text-align: center;
+    }
+
+    .menu h2 {
+      font-size: 36px;
+      color: #006241;
+      margin-bottom: 40px;
+    }
+
+    .menu-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .menu-card {
+      background-color: #f5f5f5;
+      width: 280px;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .menu-card h3 {
+      margin-top: 15px;
+      font-size: 20px;
+      color: #006241;
+    }
+
+    .menu-card p {
+      font-size: 14px;
+      color: #555;
+      margin-top: 5px;
+    }
+
+    .about {
+      background-color: #e6f2ed;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 36px;
+      color: #006241;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+      color: #444;
+    }
+
+    footer {
+      background-color: #006241;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .menu-items {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero h2 {
+        font-size: 32px;
+      }
+
+      .menu-card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Starbucks</h1>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Your Daily Brew</h2>
+    <p>Discover handcrafted beverages, premium coffee, and delicious treats, all in one cozy place.</p>
+    <a href="#menu" class="btn">Explore Menu</a>
+  </div>
+
+  <section id="menu" class="menu">
+    <h2>Popular Drinks</h2>
+    <div class="menu-items">
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1587731346641-04cf99b69c98?auto=format&fit=crop&w=600&q=80" alt="Latte">
+        <h3>Caffè Latte</h3>
+        <p>Smooth espresso blended with steamed milk and topped with a light foam.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1605478365673-9b82a983fad0?auto=format&fit=crop&w=600&q=80" alt="Frappuccino">
+        <h3>Mocha Frappuccino</h3>
+        <p>Rich mocha flavor with blended coffee, milk, ice, and whipped cream.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1590080876270-ec6c79a75f0d?auto=format&fit=crop&w=600&q=80" alt="Cold Brew">
+        <h3>Cold Brew</h3>
+        <p>Slow-steeped in cool water for a super smooth flavor and refreshing taste.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Starbucks</h2>
+    <p>Since 1971, Starbucks has brought the world quality coffee, passion for connection, and dedication to community. From bean to cup, we strive to provide the finest experience possible.</p>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2025 Starbucks Coffee. All rights reserved. | Made with ☕ & 💚</p>
+  </footer>
+
+</body>
+</html>
